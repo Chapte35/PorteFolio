@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg: #fefefe;
+  --dark: #1b1817;
+  --text: #0b0a09;
+  --muted: #6b6560;
+  --border: #e7e4e3;
+  --border-dark: #2e2a28;
+  --accent: #d4a853;
+  --accent-dim: #b8923f;
+  --surface: #f4f1ef;
+}
+
+html.dark {
+  --bg: #0f0e0d;
+  --dark: #f4f1ef;
+  --text: #e7e4e3;
+  --muted: #8a8480;
+  --border: #2a2724;
+  --border-dark: #e7e4e3;
+  --accent: #d4a853;
+  --accent-dim: #b8923f;
+  --surface: #1a1816;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; }
+code, pre, .mono { font-family: 'JetBrains Mono', monospace; }
+::selection { background: var(--accent); color: var(--dark); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
